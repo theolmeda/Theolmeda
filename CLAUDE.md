@@ -10,6 +10,8 @@ de Notion (página "Julie de la Playa").
 ## Preferencias para trabajar con Claude
 - Idioma: español (rioplatense).
 - La información del negocio se guarda en dos lugares: este archivo y la memoria de Notion. Al agregar o cambiar algo, actualizar ambos.
+- En anuncios y posteos **no poner el precio** (lo pidió para el carrusel Westwood y se mantiene).
+- Antes de publicar, pausar o cambiar presupuestos en Meta: armar como borrador y esperar su aprobación.
 
 ## El negocio
 - Nombre: Julie de la Playa
@@ -20,24 +22,50 @@ de Notion (página "Julie de la Playa").
 ## Productos y servicios
 - Indumentaria femenina
 - Lencería femenina
-- Detalle de líneas y productos: _(pendiente)_
+- **Cápsula Westwood** (inspirada en Vivienne Westwood), numerada:
+  - **#002 Falda Westwood**: seda y tartanes en patchwork, corte asimétrico envolvente, lazo en la cintura, **talle único regulable**, hecha a mano en pocas unidades. Pre venta 1 agotada en 2 días; **pre venta 2** con despacho desde el miércoles 16/12/2026.
+    Link: https://juliedelaplaya.com.ar/productos/capsula-002-falda-westwood-pre-venta-16lc0/
+  - **#003 Falda The Orb**: cey con spandex gris con lunares negros, ruedo asimétrico en puntas, lazo en la cintura. El nombre viene del símbolo Orb de Vivienne Westwood (los lunares como pequeños planetas). Con stock en la web (dic 2026).
+    Link: https://juliedelaplaya.com.ar/productos/003-falda-the-orb-1bsl9/
+- Detalle de otras líneas y productos: _(pendiente)_
 
 ## Clientes
 - Generalmente mujeres.
+- Hay un público **plus size** con conjunto de anuncios propio. Para ese público el mensaje "talle único regulable / se ata a tu medida" es un buen gancho.
 
 ## Marca e identidad
-- Tono de comunicación: _(pendiente)_
-- Colores / estilo visual: _(pendiente)_
-- Web (tienda online): https://juliedelaplaya.com.ar
+- Tono de comunicación: cercano, con actitud. Frases usadas: "Lo clásico, con actitud", "Elegí bien. Elegí la tuya".
+- Estilo visual de las placas (carruseles e historias):
+  - Tipografías: Archivo condensada (peso 900, mayúsculas) para títulos y Work Sans para textos.
+  - Colores: negro #0b0b0b, rosa #e8318a, amarillo #f5c400 (etiquetas inclinadas). Para The Orb se usó azul Klein #002fa7 en lugar del rosa, más franja gris con lunares.
+  - Historias: dejar el texto entre 230 y 1620 px de alto (zona segura).
+- Fotos de terceros (por ejemplo, fotos de prensa de Vivienne Westwood): usarlas solo en posteos orgánicos con crédito, nunca en anuncios pagos (riesgo de derechos de autor).
+- Web (tienda online, Tiendanube): https://juliedelaplaya.com.ar
 - Instagram: https://www.instagram.com/juliedelaplaya
 
 ## Precios, proveedores y canales de venta
-_(pendiente)_
+- Canal principal: tienda online (Tiendanube) + Instagram.
+- Publicidad: Meta Ads, cuenta **Julie DOLAR** (ID 857532983864963, en USD).
+- Precios y proveedores: _(pendiente)_
+
+## Publicidad en Meta (estado a dic 2026)
+Campaña "29.07 | Embudo | Venta" (objetivo ventas, optimiza compras en la web). Conjuntos:
+- **LAL** "16.10 | TOFU | Venta | LAL purch 730D" — USD 12/día. Anuncio fuerte: "Post falda". También video pre venta Westwood y video historias Westwood.
+- **Adv+** "18.09 | TOFU | Venta | Adv+". Anuncio fuerte: "Catálogo" (sigue activo). También carrusel The Orb (desde 06/12) y video cápsula.
+- **Plus size** "29.08 | TOFU | Venta | Int. Plus size" — USD 9/día. Activos: "falda lunar" y "Video talle regulable" (desde 08/12).
 
 ## Objetivos y proyectos actuales
-_(pendiente)_
+- Vender la pre venta 2 de la Falda Westwood antes del despacho del 16/12/2026.
+- Lanzar la Falda The Orb (carrusel y historias armados, anuncio en Adv+).
+- Bajar el costo por compra del conjunto Plus size (subió a USD 30,52 en la semana del 1 al 7/12).
+- Evaluar subir LAL de USD 12 a 14–15/día antes del 16/12.
+- Chequeos programados: 08/12 (LAL, pre venta, The Orb) y 11/12 (Plus size).
 
 ## Historial de decisiones
 | Fecha | Decisión | Motivo |
 |-------|----------|--------|
 | 2026-11-03 | Crear la memoria del negocio en el repo y en Notion | Tenerla respaldada en dos lugares |
+| 2026-12-04 | Publicar carrusel e historias de la Falda Westwood en LAL y Adv+; pausar anuncios de catálogo de LAL y Plus size | Probar contenido propio de la cápsula |
+| 2026-12-05 | Publicar video de pre venta de la Falda Westwood en LAL y Plus size | Empujar la pre venta 2 |
+| 2026-12-06 | Publicar carrusel The Orb en Adv+ (solo fotos propias, azul Klein) y pausar los carruseles Westwood | Los carruseles Westwood casi no gastaban o no traían compras; reemplazar en vez de sumar |
+| 2026-12-08 | En Plus size: pausar "video cápsula" y el video de pre venta; publicar "Video talle regulable" | El video cápsula se llevaba el 92% del gasto con 1 compra; el gancho de talle regulable es más relevante para ese público |
