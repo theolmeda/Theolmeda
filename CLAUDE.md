@@ -54,7 +54,7 @@ de Notion (página "Julie de la Playa").
 
 ## Publicidad en Meta (estado a dic 2026)
 Campaña "29.07 | Embudo | Venta" (objetivo ventas, optimiza compras en la web). Conjuntos:
-- **LAL** "16.10 | TOFU | Venta | LAL purch 730D" — USD 14/día (desde 08/12; antes 12). Anuncio fuerte: "Post falda". También video pre venta Westwood y "falda irregular".
+- **LAL** "16.10 | TOFU | Venta | LAL purch 730D" — USD 14/día (desde 08/12; antes 12). Anuncio fuerte: "Post falda". También video pre venta Westwood, "falda irregular", "video capsula" y "Carrusel Cowboy" (desde 09/12).
 - **Adv+** "18.09 | TOFU | Venta | Adv+". Anuncio fuerte: "Catálogo" (sigue activo). También carrusel The Orb (desde 06/12) y video cápsula.
 - **Plus size** "29.08 | TOFU | Venta | Int. Plus size" — USD 9/día. Activos: "falda lunar", "Video talle regulable" (desde 08/12), "Carrusel Shibori" y "Video Shibori" (desde 09/12).
 
@@ -63,7 +63,7 @@ Campaña "29.07 | Embudo | Venta" (objetivo ventas, optimiza compras en la web).
 - Lanzar la Falda The Orb (carrusel y historias armados, anuncio en Adv+).
 - Bajar el costo por compra del conjunto Plus size (subió a USD 30,52 en la semana del 1 al 7/12).
 - LAL subió a USD 14/día el 08/12; si el costo por compra sigue por debajo de ~USD 9, llevarlo a 15 antes del 16/12.
-- Chequeo programado: 11/12 (Plus size, LAL, The Orb y Shibori).
+- Chequeo programado: 11/12 (Plus size, LAL, The Orb, Shibori y Cowboy).
 - La Falda Westwood se quedó sin stock (09/12). Siguen activos 3 anuncios que llevan a su pre venta ("Video talle regulable" en Plus size, "Video falda 3D pre venta" en LAL, "Westwood · Video historias" en Adv+); por ahora decidió no pausarlos.
 
 ## Historial de decisiones
@@ -76,3 +76,4 @@ Campaña "29.07 | Embudo | Venta" (objetivo ventas, optimiza compras en la web).
 | 2026-12-08 | En Plus size: pausar "video cápsula" y el video de pre venta; publicar "Video talle regulable" | El video cápsula se llevaba el 92% del gasto con 1 compra; el gancho de talle regulable es más relevante para ese público |
 | 2026-12-08 | En LAL: pausar "Westwood · Video historias" y subir presupuesto de USD 12 a 14/día | El video gastó USD 10,54 sin compras; el conjunto tiene ROAS 10,7 y conviene invertir más antes del despacho del 16/12 |
 | 2026-12-09 | Publicar "Carrusel Shibori" y "Video Shibori" en Plus size (placas blanco/negro/gris) | Sin stock de la Westwood; sumar producto nuevo al conjunto que tenía solo 2 anuncios. Decidió no pausar por ahora los anuncios Westwood |
+| 2026-12-09 | Publicar "Carrusel Cowboy" (#007, solo las 3 primeras placas, sin mencionar el talle) en LAL, no en Plus size | Decisión de la dueña; Plus size ya tenía 4 anuncios activos |
