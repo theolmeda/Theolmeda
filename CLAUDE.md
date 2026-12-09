@@ -29,6 +29,8 @@ de Notion (página "Julie de la Playa").
     Link: https://juliedelaplaya.com.ar/productos/003-falda-the-orb-1bsl9/
   - **#008 Falda Shibori**: seda satinada **estampada** (negro y crudo) con estampa inspirada en la técnica japonesa shibori — no es teñida a mano, decir "estampa inspirada en el shibori". Ruedo asimétrico en puntas, lazo en la cintura, talle único regulable. Placas en blanco, negro y gris (gris #3d3d3d).
     Link: https://juliedelaplaya.com.ar/productos/008-falda-shibori-1ertn/
+  - **#007 Falda Cowboy**: seda satinada con brillo sutil y caída fluida, animal print (en las fotos se ve crudo y negro, tipo vaca; la web dice "estilo cebra en blanco, gris/plata y negro"). Corte irregular asimétrico en puntas, lazo para anudar en la cintura, **talle único adaptable del 90 al 110 aprox.** Con stock en la web (dic 2026). Concepto de las placas: "Cowgirl de ciudad" (crudo, negro y acento camel #b8743a, franja con manchas).
+    Link: https://juliedelaplaya.com.ar/productos/007-falda-cowboy-bi6q7/
 - Detalle de otras líneas y productos: _(pendiente)_
 
 ## Clientes
