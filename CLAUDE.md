@@ -27,7 +27,7 @@ de Notion (página "Julie de la Playa").
     Link: https://juliedelaplaya.com.ar/productos/capsula-002-falda-westwood-pre-venta-16lc0/
   - **#003 Falda The Orb**: cey con spandex gris con lunares negros, ruedo asimétrico en puntas, lazo en la cintura. El nombre viene del símbolo Orb de Vivienne Westwood (los lunares como pequeños planetas). Con stock en la web (dic 2026).
     Link: https://juliedelaplaya.com.ar/productos/003-falda-the-orb-1bsl9/
-  - **#008 Falda Shibori**: seda satinada **estampada** (negro y crudo) con estampa inspirada en la técnica japonesa shibori — no es teñida a mano, decir "estampa inspirada en el shibori". Ruedo asimétrico en puntas, lazo en la cintura, talle único regulable. Placas en azul índigo #1f2d6e.
+  - **#008 Falda Shibori**: seda satinada **estampada** (negro y crudo) con estampa inspirada en la técnica japonesa shibori — no es teñida a mano, decir "estampa inspirada en el shibori". Ruedo asimétrico en puntas, lazo en la cintura, talle único regulable. Placas en blanco, negro y gris (gris #3d3d3d).
     Link: https://juliedelaplaya.com.ar/productos/008-falda-shibori-1ertn/
 - Detalle de otras líneas y productos: _(pendiente)_
 
