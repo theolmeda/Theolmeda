@@ -64,7 +64,9 @@ Campaña "29.07 | Embudo | Venta" (objetivo ventas, optimiza compras en la web).
 - Bajar el costo por compra del conjunto Plus size (subió a USD 30,52 en la semana del 1 al 7/12).
 - LAL subió a USD 14/día el 08/12; si el costo por compra sigue por debajo de ~USD 9, llevarlo a 15 antes del 16/12.
 - Chequeo programado: 11/12 (Plus size, LAL, The Orb, Shibori y Cowboy).
-- La Falda Westwood se quedó sin stock (09/12). Siguen activos 3 anuncios que llevan a su pre venta ("Video talle regulable" en Plus size, "Video falda 3D pre venta" en LAL, "Westwood · Video historias" en Adv+); por ahora decidió no pausarlos.
+- La Falda Westwood se quedó sin stock el 09/12 y **volvió a tener stock el 11/12**. Siguen activos 3 anuncios que llevan a su página ("Video talle regulable" en Plus size, "Video falda 3D pre venta" en LAL, "Westwood · Video historias" en Adv+).
+- Conjunto nuevo de retargeting "11.12 | BOFU | Venta | RTG duro" (USD 6/día, mismos públicos que el "26.06 RTG DURO": visitas web 120D, compradoras 180D y 730D, carrito 90D, interacción IG 365D) armado como borrador, sin publicar. Es el único tipo de público pausado que rindió como los activos (26.06 RTG DURO: USD 10,91 por compra, ROAS 7,5; 29.07 BOFU Rtg: USD 12,51, ROAS 6,3).
+- Placas armadas para anuncios: carrusel "Tus fiestas, con actitud" (Cebra, Shibori, The Orb; franja bordó #7a1023 con estrellas plateadas) y carrusel "Una falda, cuatro actitudes" (Westwood, The Orb, Shibori, Cebra). Falta el link de la Falda Cebra.
 
 ## Historial de decisiones
 | Fecha | Decisión | Motivo |
@@ -76,4 +78,5 @@ Campaña "29.07 | Embudo | Venta" (objetivo ventas, optimiza compras en la web).
 | 2026-12-08 | En Plus size: pausar "video cápsula" y el video de pre venta; publicar "Video talle regulable" | El video cápsula se llevaba el 92% del gasto con 1 compra; el gancho de talle regulable es más relevante para ese público |
 | 2026-12-08 | En LAL: pausar "Westwood · Video historias" y subir presupuesto de USD 12 a 14/día | El video gastó USD 10,54 sin compras; el conjunto tiene ROAS 10,7 y conviene invertir más antes del despacho del 16/12 |
 | 2026-12-09 | Publicar "Carrusel Shibori" y "Video Shibori" en Plus size (placas blanco/negro/gris) | Sin stock de la Westwood; sumar producto nuevo al conjunto que tenía solo 2 anuncios. Decidió no pausar por ahora los anuncios Westwood |
+| 2026-12-11 | Armar en borrador el conjunto de retargeting "11.12 RTG duro" con los públicos del "26.06 RTG DURO" | En el historial de la cuenta, el retargeting es el único público pausado que rindió como los activos |
 | 2026-12-09 | Publicar "Carrusel Cowboy" (#007, solo las 3 primeras placas, sin mencionar el talle) en LAL, no en Plus size | Decisión de la dueña; Plus size ya tenía 4 anuncios activos |
