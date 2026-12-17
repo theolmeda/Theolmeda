@@ -36,6 +36,7 @@ de Notion (página "Julie de la Playa").
 ## Clientes
 - Generalmente mujeres.
 - Hay un público **plus size** con conjunto de anuncios propio. Para ese público el mensaje "talle único regulable / se ata a tu medida" es un buen gancho.
+- **Hombres (en evaluación, dic 2026):** quiere probar vender las faldas a hombres de 20 a 40 años. Son exactamente las mismas faldas que las de mujer y se atan igual; para hombres se lookearon con telas finas y livianas. Datos de la cuenta (desde el inicio): a hombres se gastaron USD 306, CTR 6,3% (mujeres 2,9%), 11 compras a USD 27,80 c/u (mujeres USD 16,74), compra promedio USD 76. Esas compras probablemente fueron regalos para mujeres, no faldas para ellos.
 
 ## Marca e identidad
 - Tono de comunicación: cercano, con actitud. Frases usadas: "Lo clásico, con actitud", "Elegí bien. Elegí la tuya".
@@ -67,6 +68,14 @@ Campaña "29.07 | Embudo | Venta" (objetivo ventas, optimiza compras en la web).
 - La Falda Westwood se quedó sin stock el 09/12 y **volvió a tener stock el 11/12**. Siguen activos 3 anuncios que llevan a su página ("Video talle regulable" en Plus size, "Video falda 3D pre venta" en LAL, "Westwood · Video historias" en Adv+).
 - Conjunto nuevo de retargeting "11.12 | BOFU | Venta | RTG duro" (USD 6/día, mismos públicos que el "26.06 RTG DURO": visitas web 120D, compradoras 180D y 730D, carrito 90D, interacción IG 365D) armado como borrador, sin publicar. Es el único tipo de público pausado que rindió como los activos (26.06 RTG DURO: USD 10,91 por compra, ROAS 7,5; 29.07 BOFU Rtg: USD 12,51, ROAS 6,3).
 - Placas armadas para anuncios: carrusel "Tus fiestas, con actitud" (Cebra, Shibori, The Orb; franja bordó #7a1023 con estrellas plateadas) y carrusel "Una falda, cuatro actitudes" (Westwood, The Orb, Shibori, Cebra). Falta el link de la Falda Cebra.
+- **Prueba público masculino (dic 2026):** fotos en el ascensor, un chico con falda de cuadros gris y negro y con falda tartán crudo y marrón, más una foto en pareja con la chica (Westwood). Nombres descriptivos hasta que confirme nombre, número de cápsula y link de esas dos faldas.
+  - Piezas armadas (franja amarilla en vez de rosa, título en banda negra arriba para no tapar la falda):
+    - Carrusel de anuncio "La falda también es tuya" (5 placas).
+    - Posteo orgánico tipo encuesta "¿Tu novio se la pondría?" (4 placas; comentá SÍ o NO y etiquetá a quien la usaría), con texto para el feed.
+    - Historia 1 "¿Tu novio la usaría?" (pareja; sticker de encuesta "Sí, re / Ni loco").
+    - Historia 2 "¿Cuál elegirías?" (chico con las dos faldas; encuesta "1 · Cuadros / 2 · Tartán").
+  - Plan: día 1, posteo e historia 1; día 2, historia 2. Con los resultados (votos, comentarios, etiquetas), decidir si se arma el conjunto "Test hombres" en Meta (hombres 20–40, AR, intereses de moda alternativa/punk/Westwood, Público Advantage+ apagado para que no se lo muestre a mujeres, USD 5–6/día por ~10 días). No se armó nada en Meta todavía.
+  - Antes de pautar: sumar fotos del chico y la palabra "unisex" en las páginas de esas faldas en la web (idealmente una categoría "Faldas unisex").
 
 ## Historial de decisiones
 | Fecha | Decisión | Motivo |
@@ -80,3 +89,4 @@ Campaña "29.07 | Embudo | Venta" (objetivo ventas, optimiza compras en la web).
 | 2026-12-09 | Publicar "Carrusel Shibori" y "Video Shibori" en Plus size (placas blanco/negro/gris) | Sin stock de la Westwood; sumar producto nuevo al conjunto que tenía solo 2 anuncios. Decidió no pausar por ahora los anuncios Westwood |
 | 2026-12-09 | Publicar "Carrusel Cowboy" (#007, solo las 3 primeras placas, sin mencionar el talle) en LAL, no en Plus size | Decisión de la dueña; Plus size ya tenía 4 anuncios activos |
 | 2026-12-11 | Armar en borrador el conjunto de retargeting "11.12 RTG duro" con los públicos del "26.06 RTG DURO" | En el historial de la cuenta, el retargeting es el único público pausado que rindió como los activos |
+| 2026-12-17 | Evaluar público masculino: primero posteo e historias orgánicas con encuesta, después decidir el conjunto "Test hombres" | Los hombres hacen más clics que las mujeres pero no hay datos de que compren faldas para ellos; medir interés barato antes de invertir |
