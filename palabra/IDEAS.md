@@ -7,6 +7,7 @@
 
 ## Nombre y símbolo
 - Nombre: **Palabra**.
+- Nombre alternativo: **Le Sang** ("la sangre" en francés). Si no se elige Palabra, la marca se llamaría así.
 - Símbolo: una **mano con la palma abierta y levantada**, como cuando alguien
   jura o "da su palabra". El gesto tiene que estar en la identidad de la marca.
 - Concepto de fondo: dar tu palabra, el compromiso, la confianza, cumplir lo que prometés.
@@ -53,7 +54,7 @@ No es una búsqueda legal: falta consultar el buscador de marcas del INPI (clase
 - **Mi Palabra / PALABRA ™ (Los Ángeles)**, @mipalabrabrand: unisex, estética chicana y urbana, desde 2024.
 - Palabra Apparel (Facebook): marca chica, parece inactiva desde 2013.
 
-**"Le Sang"** (alternativa como submarca; significa "la sangre" en francés)
+**"Le Sang"** (nombre alternativo si no se elige Palabra; significa "la sangre" en francés)
 - Argentina: no apareció nada.
 - **Le Sang Clothing (Los Ángeles)**, lesangclothing.com: remeras gráficas, lema "Held together by blood".
 - Le Sang en calzado (Alive Shoes) y "The Sang Clothing" (mayorista de Los Ángeles).
@@ -66,6 +67,7 @@ No es una búsqueda legal: falta consultar el buscador de marcas del INPI (clase
 ## Registro de ideas
 | Fecha | Idea |
 |-------|------|
+| 2026-12-17 | Le Sang queda como nombre alternativo (no submarca). |
 | 2026-12-17 | Búsqueda de marcas con el nombre Palabra y Le Sang (ver sección). |
 | 2026-12-17 | Se suma la referencia estética (foto de perfil) y la bio del Instagram. |
 | 2026-12-17 | Primera definición: nombre, símbolo de la mano, unisex, atemporal, oscuro/industrial, universo de libros, poesía y letras de canciones. |
