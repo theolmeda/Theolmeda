@@ -2,6 +2,8 @@
 
 > Proyecto en etapa de ideas: todavía no hay nada concreto.
 > Acá se van anotando las ideas a medida que surgen.
+> Hay una copia en la memoria de Notion (página "Palabra"): https://app.notion.com/p/43904f2f7dd5812ca317e435790baaea
+> Al agregar o cambiar algo, actualizar los dos lugares.
 
 ## Nombre y símbolo
 - Nombre: **Palabra**.
