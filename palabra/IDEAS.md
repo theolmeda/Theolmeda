@@ -16,8 +16,14 @@
 ## Estética
 - Paleta: **negros y tonos oscuros**. Poco color.
 - Estilo **industrial**, oscuro.
-- Referencia: la foto de perfil del Instagram de la marca (sacada de Pinterest).
-  _(pendiente: describirla cuando la tengamos)_
+- Referencia: la foto de perfil del Instagram (sacada de Pinterest).
+  Captura en `referencias/instagram-perfil.jpg`.
+  - Foto en **blanco y negro** sobre fondo **negro total**, en un círculo.
+  - Una **mano con la palma de frente y levantada**: el gesto de jurar o dar la palabra.
+  - Los dedos índice, medio y anular son **alargados, casi irreales**. Le dan un
+    toque inquietante, artístico, medio surrealista.
+  - La piel tiene **marcas o inscripciones finas**, como si la mano estuviera escrita.
+  - Mucho contraste, textura, cero color. Estética cruda y poética.
 
 ## Universo de la marca: la palabra
 Todo lo relacionado con la palabra tiene que estar presente en la marca:
@@ -26,7 +32,14 @@ Todo lo relacionado con la palabra tiene que estar presente en la marca:
 - Música, sobre todo las **letras de canciones**.
 
 ## Redes
-- Instagram: https://www.instagram.com/palabra_____/ (por ahora está vacío).
+- Instagram: https://www.instagram.com/palabra_____/ (por ahora sin publicaciones, 31 seguidores).
+- Nombre en el perfil: **Palabra | Arte & Comunicación**.
+- Bio actual:
+  > La palabra como medio de construcción y conocimiento.
+  > Hablando desde la profundidad.
+  > Observar y comunicar.
+- Nota: la cuenta nació como proyecto de "arte y comunicación". Hay que decidir
+  si la bio se adapta a la marca de ropa o si se mantiene ese espíritu.
 
 ## Preguntas abiertas
 - ¿A qué público apunta (edad, estilo)?
@@ -36,4 +49,5 @@ Todo lo relacionado con la palabra tiene que estar presente en la marca:
 ## Registro de ideas
 | Fecha | Idea |
 |-------|------|
+| 2026-12-17 | Se suma la referencia estética (foto de perfil) y la bio del Instagram. |
 | 2026-12-17 | Primera definición: nombre, símbolo de la mano, unisex, atemporal, oscuro/industrial, universo de libros, poesía y letras de canciones. |
