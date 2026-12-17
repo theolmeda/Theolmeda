@@ -26,7 +26,7 @@ Todo lo relacionado con la palabra tiene que estar presente en la marca:
 - Música, sobre todo las **letras de canciones**.
 
 ## Redes
-- Instagram: _(pendiente: link)_ (por ahora está vacío).
+- Instagram: https://www.instagram.com/palabra_____/ (por ahora está vacío).
 
 ## Preguntas abiertas
 - ¿A qué público apunta (edad, estilo)?
