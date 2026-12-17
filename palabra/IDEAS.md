@@ -43,6 +43,21 @@ Todo lo relacionado con la palabra tiene que estar presente en la marca:
 - Nota: la cuenta nació como proyecto de "arte y comunicación". Hay que decidir
   si la bio se adapta a la marca de ropa o si se mantiene ese espíritu.
 
+## Marcas con el mismo nombre (búsqueda web del 2026-12-17)
+No es una búsqueda legal: falta consultar el buscador de marcas del INPI (clase 25, indumentaria).
+
+**"Palabra"**
+- Argentina: no apareció ninguna marca de ropa con ese nombre.
+- **Palabra (Brooklyn, EE. UU.)**, palabranyc.com: remeras y buzos con palabras y frases
+  en varios idiomas; por cada venta donan un libro. **Concepto muy parecido** (palabras + libros).
+- **Mi Palabra / PALABRA ™ (Los Ángeles)**, @mipalabrabrand: unisex, estética chicana y urbana, desde 2024.
+- Palabra Apparel (Facebook): marca chica, parece inactiva desde 2013.
+
+**"Le Sang"** (alternativa como submarca; significa "la sangre" en francés)
+- Argentina: no apareció nada.
+- **Le Sang Clothing (Los Ángeles)**, lesangclothing.com: remeras gráficas, lema "Held together by blood".
+- Le Sang en calzado (Alive Shoes) y "The Sang Clothing" (mayorista de Los Ángeles).
+
 ## Preguntas abiertas
 - ¿A qué público apunta (edad, estilo)?
 - ¿Cómo entran las palabras en las prendas? (frases, versos, tipografías, etiquetas…)
@@ -51,5 +66,6 @@ Todo lo relacionado con la palabra tiene que estar presente en la marca:
 ## Registro de ideas
 | Fecha | Idea |
 |-------|------|
+| 2026-12-17 | Búsqueda de marcas con el nombre Palabra y Le Sang (ver sección). |
 | 2026-12-17 | Se suma la referencia estética (foto de perfil) y la bio del Instagram. |
 | 2026-12-17 | Primera definición: nombre, símbolo de la mano, unisex, atemporal, oscuro/industrial, universo de libros, poesía y letras de canciones. |
