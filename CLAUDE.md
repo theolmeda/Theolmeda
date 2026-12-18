@@ -57,6 +57,7 @@ de Notion (página "Julie de la Playa").
 Campaña "29.07 | Embudo | Venta" (objetivo ventas, optimiza compras en la web). Conjuntos:
 - **LAL** "16.10 | TOFU | Venta | LAL purch 730D" — USD 14/día (desde 08/12; antes 12). Anuncio fuerte: "Post falda". También video pre venta Westwood, "falda irregular", "video capsula" y "Carrusel Cowboy" (desde 09/12).
 - **Adv+** "18.09 | TOFU | Venta | Adv+". Anuncio fuerte: "Catálogo" (sigue activo). También carrusel The Orb (desde 06/12) y video cápsula.
+- **Hombres** "18.12 | TOFU | Venta | Hombres 20-40" — USD 5/día, desde 18/12. Anuncio: "Post encuesta hombres · falda unisex" (posteo de IG, botón a la categoría Unisex).
 - **Plus size** "29.08 | TOFU | Venta | Int. Plus size" — USD 9/día. Activos: "falda lunar", "Video talle regulable" (desde 08/12), "Carrusel Shibori" y "Video Shibori" (desde 09/12).
 
 ## Objetivos y proyectos actuales
@@ -77,7 +78,7 @@ Campaña "29.07 | Embudo | Venta" (objetivo ventas, optimiza compras en la web).
   - Plan: día 1, posteo e historia 1; día 2, historia 2. Con los resultados (votos, comentarios, etiquetas), decidir si se arma el conjunto "Test hombres" en Meta (hombres 20–40, AR, intereses de moda alternativa/punk/Westwood, Público Advantage+ apagado para que no se lo muestre a mujeres, USD 5–6/día por ~10 días). No se armó nada en Meta todavía.
   - Antes de pautar: sumar fotos del chico y la palabra "unisex" en las páginas de esas faldas en la web (idealmente una categoría "Faldas unisex").
   - 18/12: cargó en la web la categoría **Unisex** (https://juliedelaplaya.com.ar/unisex-75vlq/) con la **#009 Falda UNISEX** (jacquard de algodón con patrón tartán, talle único). Publicó en IG el posteo encuesta ("Vivienne Westwood ya lo hacía: la falda nunca tuvo género…", 17/12).
-  - Conjunto **"18.12 | TOFU | Venta | Hombres 20-40"** armado en borrador, sin publicar: campaña "29.07 | Embudo | Venta", USD 5/día, hombres 20–40, AR, Público Advantage+ apagado, sin intereses (no se pudieron cargar desde Claude). Anuncio "Post encuesta hombres · falda unisex": el posteo de IG tal cual, botón "Comprar" a la categoría Unisex, sin mejoras automáticas ni productos del catálogo.
+  - Conjunto **"18.12 | TOFU | Venta | Hombres 20-40"** publicado el 18/12 (activo, en revisión de Meta): campaña "29.07 | Embudo | Venta", USD 5/día, hombres 20–40, AR, Público Advantage+ apagado, sin intereses (no se pudieron cargar desde Claude). Anuncio "Post encuesta hombres · falda unisex": el posteo de IG tal cual, botón "Comprar" a la categoría Unisex, sin mejoras automáticas ni productos del catálogo.
 
 ## Historial de decisiones
 | Fecha | Decisión | Motivo |
@@ -92,3 +93,4 @@ Campaña "29.07 | Embudo | Venta" (objetivo ventas, optimiza compras en la web).
 | 2026-12-09 | Publicar "Carrusel Cowboy" (#007, solo las 3 primeras placas, sin mencionar el talle) en LAL, no en Plus size | Decisión de la dueña; Plus size ya tenía 4 anuncios activos |
 | 2026-12-11 | Armar en borrador el conjunto de retargeting "11.12 RTG duro" con los públicos del "26.06 RTG DURO" | En el historial de la cuenta, el retargeting es el único público pausado que rindió como los activos |
 | 2026-12-17 | Evaluar público masculino: primero posteo e historias orgánicas con encuesta, después decidir el conjunto "Test hombres" | Los hombres hacen más clics que las mujeres pero no hay datos de que compren faldas para ellos; medir interés barato antes de invertir |
+| 2026-12-18 | Publicar el conjunto "Hombres 20-40" (USD 5/día, Advantage+ apagado) con el posteo encuesta de IG y botón a la categoría Unisex | Probar con poco presupuesto si hay hombres que compran la falda para ellos |
