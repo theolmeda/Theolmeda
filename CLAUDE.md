@@ -76,6 +76,8 @@ Campaña "29.07 | Embudo | Venta" (objetivo ventas, optimiza compras en la web).
     - Historia 2 "¿Cuál elegirías?" (chico con las dos faldas; encuesta "1 · Cuadros / 2 · Tartán").
   - Plan: día 1, posteo e historia 1; día 2, historia 2. Con los resultados (votos, comentarios, etiquetas), decidir si se arma el conjunto "Test hombres" en Meta (hombres 20–40, AR, intereses de moda alternativa/punk/Westwood, Público Advantage+ apagado para que no se lo muestre a mujeres, USD 5–6/día por ~10 días). No se armó nada en Meta todavía.
   - Antes de pautar: sumar fotos del chico y la palabra "unisex" en las páginas de esas faldas en la web (idealmente una categoría "Faldas unisex").
+  - 18/12: cargó en la web la categoría **Unisex** (https://juliedelaplaya.com.ar/unisex-75vlq/) con la **#009 Falda UNISEX** (jacquard de algodón con patrón tartán, talle único). Publicó en IG el posteo encuesta ("Vivienne Westwood ya lo hacía: la falda nunca tuvo género…", 17/12).
+  - Conjunto **"18.12 | TOFU | Venta | Hombres 20-40"** armado en borrador, sin publicar: campaña "29.07 | Embudo | Venta", USD 5/día, hombres 20–40, AR, Público Advantage+ apagado, sin intereses (no se pudieron cargar desde Claude). Anuncio "Post encuesta hombres · falda unisex": el posteo de IG tal cual, botón "Comprar" a la categoría Unisex, sin mejoras automáticas ni productos del catálogo.
 
 ## Historial de decisiones
 | Fecha | Decisión | Motivo |
