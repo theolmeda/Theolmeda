@@ -57,7 +57,7 @@ de Notion (página "Julie de la Playa").
 Campaña "29.07 | Embudo | Venta" (objetivo ventas, optimiza compras en la web). Conjuntos:
 - **LAL** "16.10 | TOFU | Venta | LAL purch 730D" — USD 14/día (desde 08/12; antes 12). Anuncio fuerte: "Post falda". También video pre venta Westwood, "falda irregular", "video capsula" y "Carrusel Cowboy" (desde 09/12).
 - **Adv+** "18.09 | TOFU | Venta | Adv+". Anuncio fuerte: "Catálogo" (sigue activo). También carrusel The Orb (desde 06/12) y video cápsula.
-- **Hombres** "18.12 | TOFU | Venta | Hombres 20-40" — USD 5/día, desde 18/12. Anuncio: "Post encuesta hombres · falda unisex" (posteo de IG, botón a la categoría Unisex).
+- **Hombres** "18.12 | TOFU | Venta | Hombres 20-40" — USD 5/día, desde 18/12. Anuncios: "Post encuesta hombres · falda unisex" (posteo de IG, botón a la categoría Unisex) y "Historias encuesta hombres · falda unisex" (desde 18/12; placa vertical "¿Tu novio se la pondría?" en historias y reels, placa 4:5 en feed, botón "Comprar" a Unisex).
 - **Plus size** "29.08 | TOFU | Venta | Int. Plus size" — USD 9/día. Activos: "falda lunar", "Video talle regulable" (desde 08/12), "Carrusel Shibori" y "Video Shibori" (desde 09/12).
 
 ## Objetivos y proyectos actuales
@@ -96,3 +96,4 @@ Campaña "29.07 | Embudo | Venta" (objetivo ventas, optimiza compras en la web).
 | 2026-12-11 | Armar en borrador el conjunto de retargeting "11.12 RTG duro" con los públicos del "26.06 RTG DURO" | En el historial de la cuenta, el retargeting es el único público pausado que rindió como los activos |
 | 2026-12-17 | Evaluar público masculino: primero posteo e historias orgánicas con encuesta, después decidir el conjunto "Test hombres" | Los hombres hacen más clics que las mujeres pero no hay datos de que compren faldas para ellos; medir interés barato antes de invertir |
 | 2026-12-18 | Publicar el conjunto "Hombres 20-40" (USD 5/día, Advantage+ apagado) con el posteo encuesta de IG y botón a la categoría Unisex | Probar con poco presupuesto si hay hombres que compran la falda para ellos |
+| 2026-12-18 | Sumar al conjunto "Hombres 20-40" el anuncio "Historias encuesta hombres · falda unisex" (versión vertical del posteo) | Que en historias y reels no se vea recortado el posteo |
