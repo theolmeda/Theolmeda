@@ -31,6 +31,10 @@ de Notion (página "Julie de la Playa").
     Link: https://juliedelaplaya.com.ar/productos/008-falda-shibori-1ertn/
   - **#007 Falda Cowboy**: seda satinada con brillo sutil y caída fluida, animal print (en las fotos se ve crudo y negro, tipo vaca; la web dice "estilo cebra en blanco, gris/plata y negro"). Corte irregular asimétrico en puntas, lazo para anudar en la cintura, **talle único adaptable del 90 al 110 aprox.** Con stock en la web (dic 2026). Concepto de las placas: "Cowgirl de ciudad" (crudo, negro y acento camel #b8743a, franja con manchas).
     Link: https://juliedelaplaya.com.ar/productos/007-falda-cowboy-bi6q7/
+  - **#004 Falda Zebra** ("Cebra"): seda satinada con brillo sutil, animal print estilo cebra en blanco, gris/plata y negro, corte irregular asimétrico en puntas, lazo para anudar. Mucho stock (13 en la web, 19/12).
+    Link: https://juliedelaplaya.com.ar/productos/004-falda-zebra-bs4xy/
+  - **#000 Falda Print** (https://juliedelaplaya.com.ar/productos/falda-irregular-print-hocl0/): **sin stock** (19/12).
+- Stock a 19/12: mucho de Westwood (15), The Orb (18) y Zebra (13); poco de Shibori y Cowboy. Priorizar Westwood, Zebra y The Orb en anuncios.
 - Detalle de otras líneas y productos: _(pendiente)_
 
 ## Clientes
@@ -55,10 +59,11 @@ de Notion (página "Julie de la Playa").
 
 ## Publicidad en Meta (estado a dic 2026)
 Campaña "29.07 | Embudo | Venta" (objetivo ventas, optimiza compras en la web). Conjuntos:
-- **LAL** "16.10 | TOFU | Venta | LAL purch 730D" — USD 14/día (desde 08/12; antes 12). Anuncio fuerte: "Post falda". También video pre venta Westwood, "falda irregular", "video capsula" y "Carrusel Cowboy" (desde 09/12).
-- **Adv+** "18.09 | TOFU | Venta | Adv+". Anuncio fuerte: "Catálogo" (sigue activo). También carrusel The Orb (desde 06/12) y video cápsula.
-- **Hombres** "18.12 | TOFU | Venta | Hombres 20-40" — USD 5/día, desde 18/12. Anuncios: "Post encuesta hombres · falda unisex" (posteo de IG, botón a la categoría Unisex) y "Historias encuesta hombres · falda unisex" (desde 18/12; placa vertical "¿Tu novio se la pondría?" en historias y reels, placa 4:5 en feed, botón "Comprar" a Unisex).
-- **Plus size** "29.08 | TOFU | Venta | Int. Plus size" — USD 9/día. Activos: "falda lunar", "Video talle regulable" (desde 08/12), "Carrusel Shibori" y "Video Shibori" (desde 09/12).
+- **LAL** "16.10 | TOFU | Venta | LAL purch 730D" — USD 15/día (visto el 18/12; antes 14). Anuncio fuerte: "Post falda". También video pre venta Westwood, "falda irregular" (lleva a la #000 Falda Print, sin stock: se propuso pausarlo), "video capsula" y "Carrusel Cowboy" (desde 09/12).
+- **Adv+** "18.09 | TOFU | Venta | Adv+" — USD 12/día. Anuncio fuerte: "Catálogo" (sigue activo). También carrusel The Orb (desde 06/12), video cápsula y "20.12 | Adv+ | Carrusel Tres actitudes" (desde 20/12).
+- **Hombres** "18.12 | TOFU | Venta | Hombres 20-40" — **pausado por ella el 19/12** (USD 9,85 gastados, 81 visitas, 0 carritos). Era USD 5/día, desde 18/12. Anuncios: "Post encuesta hombres · falda unisex" (posteo de IG, botón a la categoría Unisex) y "Historias encuesta hombres · falda unisex" (desde 18/12; placa vertical "¿Tu novio se la pondría?" en historias y reels, placa 4:5 en feed, botón "Comprar" a Unisex).
+- **RTG duro** "20.12 | BOFU | Venta | RTG duro" — USD 6/día, desde 20/12. Públicos: visitas web 120D, carrito 90D, compradoras 180D y 730D, interacción IG 365D (mujeres 18-65, AR, Advantage+ Audience apagado). Anuncios: "20.12 | RTG | Carrusel Tres actitudes" y "20.12 | RTG | Post falda".
+- **Plus size** "29.08 | TOFU | Venta | Int. Plus size" — USD 11/día (visto el 18/12; antes 9). Activos: "falda lunar", "Video talle regulable" (desde 08/12), "Carrusel Shibori" y "Video Shibori" (desde 09/12).
 
 ## Objetivos y proyectos actuales
 - Vender la pre venta 2 de la Falda Westwood antes del despacho del 16/12/2026.
@@ -69,8 +74,9 @@ Campaña "29.07 | Embudo | Venta" (objetivo ventas, optimiza compras en la web).
 - Chequeo programado: lunes 22/12 a las 16:07 (conjunto Hombres 20-40).
 - **Las faldas no están en el catálogo de Meta (18/12):** el feed de Tiendanube (https://juliedelaplaya.com.ar/fb_catalog.xml, 469 ítems) trae casi solo lencería, conjuntos, tops y shorts; no incluye ninguna falda de la cápsula (#001 a #009) ni la Shibori, The Orb o Cowboy. Por eso no se puede hacer un anuncio de catálogo de faldas, y el anuncio "Catálogo" de Adv+ tampoco muestra faldas. Hay que revisar en Tiendanube qué productos se sincronizan con Facebook/Instagram.
 - La Falda Westwood se quedó sin stock el 09/12 y **volvió a tener stock el 11/12**. Siguen activos 3 anuncios que llevan a su página ("Video talle regulable" en Plus size, "Video falda 3D pre venta" en LAL, "Westwood · Video historias" en Adv+).
-- Conjunto nuevo de retargeting "11.12 | BOFU | Venta | RTG duro" (USD 6/día, mismos públicos que el "26.06 RTG DURO": visitas web 120D, compradoras 180D y 730D, carrito 90D, interacción IG 365D) armado como borrador, sin publicar. Es el único tipo de público pausado que rindió como los activos (26.06 RTG DURO: USD 10,91 por compra, ROAS 7,5; 29.07 BOFU Rtg: USD 12,51, ROAS 6,3).
-- Placas armadas para anuncios: carrusel "Tus fiestas, con actitud" (Cebra, Shibori, The Orb; franja bordó #7a1023 con estrellas plateadas) y carrusel "Una falda, cuatro actitudes" (Westwood, The Orb, Shibori, Cebra). Falta el link de la Falda Cebra.
+- El borrador "11.12 RTG duro" desapareció de la cuenta; se rehízo y publicó como **"20.12 | BOFU | Venta | RTG duro"** (ver arriba). Los públicos de retargeting Es el único tipo de público pausado que rindió como los activos (26.06 RTG DURO: USD 10,91 por compra, ROAS 7,5; 29.07 BOFU Rtg: USD 12,51, ROAS 6,3).
+- **Carrusel "Una falda, tres actitudes"** (20/12): Westwood, Zebra y The Orb (5 placas, franja rosa), cada placa con el link de su falda, sin precio. Publicado en Adv+ y en RTG duro.
+- Placas armadas para anuncios: carrusel "Tus fiestas, con actitud" (Cebra, Shibori, The Orb; franja bordó #7a1023 con estrellas plateadas) y carrusel "Una falda, cuatro actitudes" (Westwood, The Orb, Shibori, Cebra). La "Cebra" es la #004 Falda Zebra.
 - **Prueba público masculino (dic 2026):** fotos en el ascensor, un chico con falda de cuadros gris y negro y con falda tartán crudo y marrón, más una foto en pareja con la chica (Westwood). Nombres descriptivos hasta que confirme nombre, número de cápsula y link de esas dos faldas.
   - Piezas armadas (franja amarilla en vez de rosa, título en banda negra arriba para no tapar la falda):
     - Carrusel de anuncio "La falda también es tuya" (5 placas).
@@ -97,3 +103,5 @@ Campaña "29.07 | Embudo | Venta" (objetivo ventas, optimiza compras en la web).
 | 2026-12-17 | Evaluar público masculino: primero posteo e historias orgánicas con encuesta, después decidir el conjunto "Test hombres" | Los hombres hacen más clics que las mujeres pero no hay datos de que compren faldas para ellos; medir interés barato antes de invertir |
 | 2026-12-18 | Publicar el conjunto "Hombres 20-40" (USD 5/día, Advantage+ apagado) con el posteo encuesta de IG y botón a la categoría Unisex | Probar con poco presupuesto si hay hombres que compran la falda para ellos |
 | 2026-12-18 | Sumar al conjunto "Hombres 20-40" el anuncio "Historias encuesta hombres · falda unisex" (versión vertical del posteo) | Que en historias y reels no se vea recortado el posteo |
+| 2026-12-19 | Pausar el conjunto "Hombres 20-40" (lo pausó ella) | En 2 días: USD 9,85, 81 visitas y 0 carritos; el pico de visitas venía de los otros conjuntos |
+| 2026-12-20 | Publicar "20.12 RTG duro" (USD 6/día) con el carrusel "Tres actitudes" y "Post falda"; sumar el carrusel a Adv+ | Aprovechar el pico de visitas y carritos antes de las fiestas; empujar las faldas con más stock (Westwood, Zebra, The Orb) |
